@@ -1,0 +1,1 @@
+SELECT MD5(SUBSTR(title, 1, 5)) AS "Titre MD5", movie.id AS "ID", UPPER(name) AS "GENRE" FROM movie JOIN movie_genre ON movie.id = movie_genre.id_movie JOIN genre ON genre.id = movie_genre.id_genre WHERE title LIKE "%ball%" AND (movie.id % 2) = 0 ORDER BY movie.id ASC;
